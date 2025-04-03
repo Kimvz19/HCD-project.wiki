@@ -22,10 +22,18 @@ Voor het eerste testmoment was er nog geen prototype om te testen. In dit geval 
 <summary>Test 2</summary>
 </details>
 
+
+***
+
+
 ## Test 3
 <details>
 <summary>Test 3</summary>
 </details>
+
+
+***
+
 
 ## Test 4
 <details>
