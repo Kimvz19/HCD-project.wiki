@@ -1,7 +1,5 @@
 ## Proces
 
-***
-
 ## Het probleem
 Eric reist vaak met het openbaar vervoer naar zijn werk, naar het theater of gewoon op een normale dag. Eric zit in een elektrische rolstoel en heeft moeite met typen doordat zijn banden van een bepaald materiaal zijn gemaakt, waardoor ze meebuigen met de grond daaronder. In het openbaar, als het voertuig beweegt, beweegt de rolstoel op zijn plek mee, waardoor dit het typen voor Eric lastig maakt. Ook omdat Eric door zijn situatie met een pennetje typt in plaats van met zijn vingers. 
 <br>
