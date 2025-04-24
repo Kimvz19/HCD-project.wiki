@@ -4,3 +4,5 @@
 2) ignore conventions
 3) prioritise identity
 4) add nonsense
+
+## design principles
