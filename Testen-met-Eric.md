@@ -2,12 +2,12 @@
 Voor het eerste testmoment was er nog geen prototype om te testen. In dit geval hebben wij nog nooit met Eric gesproken of hem gezien, dus werd het eerste testmoment gebruikt om Eric te leren kennen. Wat heeft zijn voorkeuren? Waarvoor zou hij de web applicatie voor willen gebruiken? Houd hij van kleuren of een bepaalde stijl? Hoe gebruikt hij zijn telefoon? Wat is voor hem mogelijk en wat niet?
 
 <details>
-<summary>Test 1</summary>
-Voor het eerste testmoment was er nog geen prototype om te testen. In dit geval hebben wij nog nooit met Eric gesproken of hem gezien, dus werd het eerste testmoment gebruikt om Eric te leren kennen. Wat heeft zijn voorkeuren? Waarvoor zou hij de web applicatie voor willen gebruiken? Houd hij van kleuren of een bepaalde stijl? Hoe gebruikt hij zijn telefoon? Wat is voor hem mogelijk en wat niet?
-</details>
-
-<details>
 <summary>bevindingen test 1</summary>
+- Hij heeft soms last van zijn schouder dus veel typen kan soms bij hem pijn veroorzaken
+- Kleuren & indelingen van de applicatie maakt hem eigenlijk niet uit
+- Hij heeft laten zien hoe hij zijn telefoon op zijn elektrische rolstoel neerzet
+- Hij gebruikt op zijn telefoon zo'n touch pen
+- Hij wilt graag typen of contact hebben met mensen op zijn telefoon in plaats van voor zich uit te staren
 </details>
 
 
