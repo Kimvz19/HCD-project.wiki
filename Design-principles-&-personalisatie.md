@@ -1,8 +1,9 @@
 ## design principles
 
 1) Study situation
-Dit principe gaat over het begrijpen van context. Wat is de situatie van Eric? De situatie van Eric heeft namelijk invloed op het ontwerp. Ik heb goed moeten kijken naar wat is zijn probleem, wat is de omgeving waarin hij de app gebruikt. 
 <br>
+Dit principe gaat over het begrijpen van context. Wat is de situatie van Eric? De situatie van Eric heeft namelijk invloed op het ontwerp. Ik heb goed moeten kijken naar wat is zijn probleem, wat is de omgeving waarin hij de app gebruikt. 
+
 <br>
 
 2) Ignore conventions
