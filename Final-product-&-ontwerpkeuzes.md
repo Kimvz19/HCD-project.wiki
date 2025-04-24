@@ -7,8 +7,13 @@
 ### header
 <img width="412" alt="Scherm­afbeelding 2025-04-24 om 22 20 34" src="https://github.com/user-attachments/assets/387ead6a-c815-4912-9e6b-f94b49c0bd6b" />
 
+<img width="409" alt="Scherm­afbeelding 2025-04-24 om 22 21 46" src="https://github.com/user-attachments/assets/c6298941-ba6f-4d1e-ac2e-fc4086c3cdc0" />
+
+**Prioritise identity**, Eric is de gebruiker & ik vond het leuk om toe te voegen > **Add nonsense**
 
 ### tapchat deel 1
+<img width="406" alt="Scherm­afbeelding 2025-04-24 om 22 23 07" src="https://github.com/user-attachments/assets/9bf761a1-93a2-4038-87af-b2bfc7435626" />
+
 ### tapchat deel 2
 ### control buttons
 
