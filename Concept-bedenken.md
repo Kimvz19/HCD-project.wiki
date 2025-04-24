@@ -1,15 +1,10 @@
-## Onderzoek concept
+## Proces
 
 ***
 
-## Concept brainstorming
-
-***
-
-
-## Concept uitwerken
-
-***
-
-
+## Het probleem
+## Concept
+## Concept uitwerking
 ## Conclusies
+## Reflecties
+
