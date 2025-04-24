@@ -82,7 +82,7 @@ Op basis van de bevindingen van de test met de leerlingen ben ik de filter butto
 Voor test 4 is het van belang dat Eric het product test omdat het product voor Eric is. Aangezien de test plaatsvind op de dag dat er ook andere mo's zijn, is het niet gelukt om te testen in de trein. Eric is naar school gekomen en heeft ieder product opnieuw getest. 
 
 <details>
-<summary>Bevindingen 4</summary>
+<summary> Bevindingen 4</summary>
 - Hij vond het super goed werken 
 - Was enthousiast over mijn idee (nog steeds, gelukkig!)
 - Hij vond de buttons nu groot genoeg
@@ -91,4 +91,11 @@ Voor test 4 is het van belang dat Eric het product test omdat het product voor E
 - Zou misschien wel een indicatie willen dat je naar beneden moet scrollen
 - Misschien zelf "onderwerpen" toevoegen
 
+</details>
+
+<details>
+<summary>Wat zou ik nog kunnen toevoegen</summary>
+- De toevoeging buttons van nieuwe onderwerpen
+- Local storage om de kant en klare zinnen op te slaan
+- De echte werking van kant en klare zinnen :)
 </details>
