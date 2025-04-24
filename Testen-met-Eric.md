@@ -20,6 +20,18 @@ Voor het eerste testmoment was er nog geen prototype om te testen. In dit geval 
 ## Test 2
 <details>
 <summary>Test 2</summary>
+Dit was de eerste echte test met Eric. De test heeft plaats gevonden op Amstel station. Het was eerst de bedoeling dat we een trein zouden nemen naar Castricum. Dit was 2 weken van te voren geregeld, maar NS had dit niet goed geregeld en de reis ging niet meer door. Dus moesten we voor een oplossing zoeken > we zijn de metro gaan nemen naar isolatorweg. De metro beweegt niet super veel, maar het was wel handig om te zien hoe hij met zijn apps omgaat. 
+
+Bevindingen van deze test:
+- Onderwerpen toevoegen voor de tekst kopjes
+- zelf kant en klare zinnen toevoegen (functie uitwerken)
+- Tekst blokjes van onderwerpen naast elkaar zetten, niet onder elkaar. (carousel)
+- volgorde > kunnen filteren op alfabetische volgorde & meest gebruikten 
+- Meer filter mogelijkheden
+- Hij vond de groottes van de buttons fijn, maar ja en nee mag korter. 
+- Zijn telefoon geeft al automatisch een feedback bericht als hij iets heeft gekopieerd, maar hij vond de feedback die ik had toegevoegd fijn! 
+- Hij stoorde zich niet aan de pastel kleuren van de buttons
+
 </details>
 
 
@@ -29,6 +41,18 @@ Voor het eerste testmoment was er nog geen prototype om te testen. In dit geval 
 ## Test 3
 <details>
 <summary>Test 3</summary>
+De derde keer testen met Eric ging jammer genoeg weer niet goed. Eric zijn elektrische rolstoel was kapot gegaan, waardoor het niet mogelijk was om met hem te testen. Met de groep van dit project zijn wij samen de sneltrein gaan pakken naar Utrecht. Onderweg zijn wij gaan testen. 
+
+De opdracht is opgesteld omdat de trein veel beweegt en het moeilijk is voor Eric om te typen. 
+Conclusie: De trein beweegt echt SUPER veel en typen met een stokje is echt ONMOGELIJk. 
+
+Bevindingen van test 3: 
+- De trein beweegt SUPER VEEL
+- Buttons moeten groter 
+- Onderwerpen zagen er goed uit, carousel werkt goed
+- Functies van eigen tekstje toevoegen is nog niet werkende, want hiervoor is eigenlijk een local storage nodig
+- De filter buttons moeten groter 
+- De styling met lichtblauw vonden ze leuk!
 </details>
 
 
