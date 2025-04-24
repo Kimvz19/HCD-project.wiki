@@ -56,9 +56,9 @@ Bevindingen van test 3:
 </details>
 
 
-<img width="494" alt="Scherm­afbeelding 2025-04-24 om 18 32 18" src="https://github.com/user-attachments/assets/5a4d7390-dd7d-4354-be27-3188e6a82159" />
+<img width="200" alt="Scherm­afbeelding 2025-04-24 om 18 32 18" src="https://github.com/user-attachments/assets/5a4d7390-dd7d-4354-be27-3188e6a82159" />
 
-<img width="490" alt="Scherm­afbeelding 2025-04-24 om 18 33 20" src="https://github.com/user-attachments/assets/35e9745c-1b32-42e9-843c-da652a476c68" />
+<img width="350" alt="Scherm­afbeelding 2025-04-24 om 18 33 20" src="https://github.com/user-attachments/assets/35e9745c-1b32-42e9-843c-da652a476c68" />
 
 ***
 
