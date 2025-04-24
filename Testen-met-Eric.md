@@ -62,4 +62,12 @@ Voor test 4 is het van belang dat Eric het product test omdat het product voor E
 
 <details>
 <summary>Bevindingen 4</summary>
+- Hij vond het super goed werken 
+- Was enthousiast over mijn idee (nog steeds, gelukkig!)
+- Hij vond de buttons nu groot genoeg
+- Was enthousiast over mijn aanpassingen
+- Vond het goed werken
+- Zou misschien wel een indicatie willen dat je naar beneden moet scrollen
+- Misschien zelf "onderwerpen" toevoegen
+
 </details>
