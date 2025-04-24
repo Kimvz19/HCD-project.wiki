@@ -5,3 +5,4 @@ Ontwerpkeuzes uitschrijven :
 
 
 ## creativiteit in mijn ontwerp
+De oplossing is origineel, buiten de gebaande paden en/of verrassend. Nonsense is op een doordachte manier toegevoegd.
