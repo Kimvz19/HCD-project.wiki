@@ -4,6 +4,9 @@ Eric reist vaak met het openbaar vervoer naar zijn werk, naar het theater of gew
 <br>
 _Hoe kan Eric dit probleem oplossen? Hoe kan hij zonder teveel typen wel berichtjes versturen?_
 
+<img width="655" alt="Scherm­afbeelding 2025-04-24 om 20 36 41" src="https://github.com/user-attachments/assets/309c0c4a-12e7-4a1d-868d-7f3da682a802" />
+
+
 ## Concept
 Mijn concept voor het probleem van Eric was een gepersonaliseerde tapchat. Deze app bevat kant en klare chatberichtjes die Eric zou kunnen "copy & paste". Dit kost 2 taps in plaats van de 20/30 letters die hij anders zou moeten typen. 
 <br>
