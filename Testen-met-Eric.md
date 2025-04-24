@@ -66,7 +66,7 @@ Bevindingen van test 3:
 - De styling met lichtblauw vonden ze leuk!
 </details>
 
-
+<details>
 <summary>Resultaat van bevindingen</summary>
 Op basis van de bevindingen van de test met de leerlingen ben ik de filter buttons nog groter gaan maken. Iedereen vond het idee super leuk en de kleur blauw 
 </details>
