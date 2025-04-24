@@ -1,9 +1,19 @@
 ## Eric's Tapchat
 
-<img width="416" alt="Scherm­afbeelding 2025-04-24 om 22 17 25" src="https://github.com/user-attachments/assets/1f044cc5-3ebe-45e1-8716-0b4d8ca4bc49" />
+<img width="410" alt="Scherm­afbeelding 2025-04-24 om 22 21 12" src="https://github.com/user-attachments/assets/19886aa8-e2ed-4455-b04b-16a23a629240" />
 
 ## Ontwerpkeuzes
- 
+
+### header
+<img width="412" alt="Scherm­afbeelding 2025-04-24 om 22 20 34" src="https://github.com/user-attachments/assets/387ead6a-c815-4912-9e6b-f94b49c0bd6b" />
+
+
+### tapchat deel 1
+### tapchat deel 2
+### control buttons
+
+
+
 
 ## creativiteit 
 Voor het probleem van Eric wilde ik een creatieve oplossing. In plaats van een verwachte keyboard heb ik een tapchat app gemaakt. Op een leuke en interactieve en minder intensieve manier kan Eric appen met sociale kring in het openbaar vervoer, maar hij zou de app natuurlijk ook buiten het reizen kunnen gebruiken. 
