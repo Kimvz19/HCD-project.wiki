@@ -10,6 +10,7 @@ Voor het eerste testmoment was er nog geen prototype om te testen. In dit geval 
 - Hij wilt graag typen of contact hebben met mensen op zijn telefoon in plaats van voor zich uit te staren
 </details>
 
+<img width="668" alt="Scherm­afbeelding 2025-04-24 om 18 31 36" src="https://github.com/user-attachments/assets/37946c6a-0990-46f3-a422-85047f73217d" />
 
 ***
 
@@ -30,6 +31,7 @@ Bevindingen van deze test:
 
 </details>
 
+<img width="186" alt="Scherm­afbeelding 2025-04-24 om 18 31 56" src="https://github.com/user-attachments/assets/bee50fa6-15ba-4140-a20d-b334efcd37c6" />
 
 ***
 
@@ -53,6 +55,8 @@ Bevindingen van test 3:
 - De styling met lichtblauw vonden ze leuk!
 </details>
 
+
+<img width="494" alt="Scherm­afbeelding 2025-04-24 om 18 32 18" src="https://github.com/user-attachments/assets/5a4d7390-dd7d-4354-be27-3188e6a82159" />
 
 ***
 
