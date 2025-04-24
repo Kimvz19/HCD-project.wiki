@@ -10,6 +10,12 @@ Voor het eerste testmoment was er nog geen prototype om te testen. In dit geval 
 - Hij wilt graag typen of contact hebben met mensen op zijn telefoon in plaats van voor zich uit te staren
 </details>
 
+<details>
+<summary>Resultaat van bevindingen</summary>
+Op basis van de bevindingen ben ik mijn idee gaan opstellen. Iedereen ging een keyboard maken, wat ik niet leuk vond. Wat is leuk om te maken en anders? En het belangrijkste, lost het vele typen op? Antwoord is : copy & paste. 
+Mijn idee is om kant en klare tekstjes te kopieëren en plakken.
+</details>
+
 <img width="668" alt="Scherm­afbeelding 2025-04-24 om 18 31 36" src="https://github.com/user-attachments/assets/37946c6a-0990-46f3-a422-85047f73217d" />
 
 ***
@@ -29,6 +35,11 @@ Bevindingen van deze test:
 - Zijn telefoon geeft al automatisch een feedback bericht als hij iets heeft gekopieerd, maar hij vond de feedback die ik had toegevoegd fijn! 
 - Hij stoorde zich niet aan de pastel kleuren van de buttons
 
+</details>
+
+<details>
+<summary>Resultaat van bevindingen</summary>
+Op basis van de bevindingen van de eerste echte test, ben ik buttons groot gaan maken, duidelijke tekst, gepersonaliseerd voor Eric, de tekst buttons onder elkaar want dan kan hij swipen in plaats van typen.
 </details>
 
 <img width="186" alt="Scherm­afbeelding 2025-04-24 om 18 31 56" src="https://github.com/user-attachments/assets/bee50fa6-15ba-4140-a20d-b334efcd37c6" />
