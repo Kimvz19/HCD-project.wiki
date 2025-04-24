@@ -27,5 +27,5 @@ Deze principe gaat over humor, niet alles hoeft zo serieus. Er mag ook zeker een
 Vasilis had mij aangeraden om out of the box te denken en hij had gelijk!
 
 
-## design principles
+## Personalisaties
 voorkeuren, gebruik, situatie en identiteit beschrijven
