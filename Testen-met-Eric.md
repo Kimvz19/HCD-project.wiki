@@ -14,10 +14,8 @@ Voor het eerste testmoment was er nog geen prototype om te testen. In dit geval 
 ***
 
 ## Test 2
-<details>
-<summary>Test 2</summary>
 Dit was de eerste echte test met Eric. De test heeft plaats gevonden op Amstel station. Het was eerst de bedoeling dat we een trein zouden nemen naar Castricum. Dit was 2 weken van te voren geregeld, maar NS had dit niet goed geregeld en de reis ging niet meer door. Dus moesten we voor een oplossing zoeken > we zijn de metro gaan nemen naar isolatorweg. De metro beweegt niet super veel, maar het was wel handig om te zien hoe hij met zijn apps omgaat. 
-</details>
+
 <details>
 <summary>Bevindingen test 2</summary>
 Bevindingen van deze test:
@@ -37,14 +35,12 @@ Bevindingen van deze test:
 
 
 ## Test 3
-<details>
-<summary>Test 3</summary>
+
 De derde keer testen met Eric ging jammer genoeg weer niet goed. Eric zijn elektrische rolstoel was kapot gegaan, waardoor het niet mogelijk was om met hem te testen. Met de groep van dit project zijn wij samen de sneltrein gaan pakken naar Utrecht. Onderweg zijn wij gaan testen. 
 
 De opdracht is opgesteld omdat de trein veel beweegt en het moeilijk is voor Eric om te typen. 
 Conclusie: De trein beweegt echt SUPER veel en typen met een stokje is echt ONMOGELIJk. 
 
-</details>
 
 <details>
 <summary>Bevindingen test 3</summary>
@@ -62,6 +58,8 @@ Bevindingen van test 3:
 
 
 ## Test 4
+Voor test 4 is het van belang dat Eric het product test omdat het product voor Eric is. Aangezien de test plaatsvind op de dag dat er ook andere mo's zijn, is het niet gelukt om te testen in de trein. Eric is naar school gekomen en heeft ieder product opnieuw getest. 
+
 <details>
-<summary>Test 4</summary>
+<summary>Bevindingen 4</summary>
 </details>
